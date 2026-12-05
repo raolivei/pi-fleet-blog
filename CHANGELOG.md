@@ -8,6 +8,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
 ### Added
 
+- **Chapter 16: The Rule Said Local. The Code Had a Fallback.** — Keeping Elder and Ollie separate, finding a cloud fallback in a privacy-first setup, enforcing local-only inference in code, and four gaps between merging and running.
 - **Chapter 13: What's Next** — A June reflection revisited in November after the watchdog and logging investigations.
 
 - **Ops Console theme** (#67): JetBrains Mono + Inter, dark by default with a light palette, green accent. Sister theme to docs.eldertree.xyz (amber).
