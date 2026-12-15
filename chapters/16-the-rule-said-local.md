@@ -52,7 +52,7 @@ The first issue was the LLM router. That's where the plan turned out to be wrong
 
 Both services had their own way of calling a model.
 
-[Chapter 10](/chapters/10-building-ollie) already said what Ollie's did: try Ollama first, and if that fails and an OpenRouter key is configured, try OpenRouter. I'd written that sentence as an accurate description of a fallback. I hadn't read it against the first line of my own workspace instructions: privacy-first, self-hosted, data stays local.
+[Chapter 10](/chapters/10-building-ollie) already said what Ollie's did: try Ollama first, and if that fails and an OpenRouter key is configured, try OpenRouter. I'd written that sentence as an accurate description of a fallback. I hadn't read it against the first key principle in my own workspace instructions: privacy-first, self-hosted, no cloud, data stays local.
 
 My plan said to make Elder's router the single, local-only one. Then I read Elder's router. Its default provider list included Gemini and Groq. Local Ollama was an option, not the rule. The plan had called it local-only, and it wasn't.
 
